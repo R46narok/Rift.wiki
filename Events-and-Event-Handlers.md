@@ -1,5 +1,5 @@
-## Events and Event Handlers
- 
+## Some theory
+
 An event, in a computing context, is an action or occurrence that can be identified by a program and has significance for system hardware or software. Events can be user-generated, such as keystrokes and mouse clicks, or system-generated, such as program loading, running out of memory and errors.
 
 In a microservice context, events are a way for asynchronous communication via a service bus. *Rift* handles events in a Pub/Sub fashion.
